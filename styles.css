@@ -884,10 +884,10 @@ html[lang="zh-Hans"] .nav-link {
     display: block;
 }
 
-/* Two 3:4 photos beside one landscape diagram, all at the same height */
+/* A 3:4 photo beside a landscape diagram, both at the same height */
 .poster-strip {
     display: grid;
-    grid-template-columns: 0.75fr 0.75fr 1.487fr;
+    grid-template-columns: 0.75fr 1.487fr;
     gap: 1px;
 }
 
@@ -1415,8 +1415,7 @@ body.no-scroll { overflow: hidden; }
 
     .projects-grid { grid-template-columns: 1fr; }
     .project-card.featured { grid-column: 1; }
-    .poster-strip { grid-template-columns: 1fr 1fr; }
-    .poster-strip img:last-child { grid-column: 1 / -1; }
+    .poster-strip { grid-template-columns: 1fr; }
 
     .skill-row {
         grid-template-columns: 1fr;

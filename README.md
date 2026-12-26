@@ -24,7 +24,7 @@ portfolio/
 ├── husky_rover.jpg                        # Photo on Husky Robotics drone firmware card (154 KB)
 ├── ep_tube_marker.jpg                     # Photo on automated laser marking card (204 KB)
 ├── legv8_datapath.jpg                     # Datapath diagram on 5-stage LEGv8 project card
-├── capstone/                              # Capstone robot photos, system diagram, and final report PDF
+├── capstone/                              # Capstone robot photo, system diagram, and final report PDF
 ├── hero/                                  # Hero portrait slideshow images (3 photos, 4:5 cropped)
 │   ├── photo-1.jpg                        # Lab work (primary)
 │   ├── photo-2.jpg                        # Bouldering on top of a boulder
