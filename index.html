@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+SC:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=8">
+    <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
     <!-- Navigation -->
@@ -42,12 +42,12 @@
                         <p class="tagline" data-zh="电气与计算机工程师">Electrical &amp; Computer Engineer</p>
                     </div>
                     <div class="hero-links">
-                        <a href="mailto:zhenyf@uw.edu" class="icon-button" aria-label="Email zhenyf@uw.edu" data-zh-aria="邮箱 zhenyf@uw.edu">
+                        <a href="mailto:franklin.fu.cab@gmail.com" class="icon-button" aria-label="Email franklin.fu.cab@gmail.com" data-zh-aria="邮箱 franklin.fu.cab@gmail.com">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                                 <rect x="3" y="5" width="18" height="14"/>
                                 <path d="M3 7l9 7 9-7"/>
                             </svg>
-                            <span>zhenyf@uw.edu</span>
+                            <span>franklin.fu.cab@gmail.com</span>
                         </a>
                         <a href="https://github.com/franklinfucab-bit" class="icon-button icon-only" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
                             <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -59,7 +59,7 @@
                                 <path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.84v2.12h.05c.53-1.01 1.84-2.08 3.79-2.08 4.06 0 4.81 2.67 4.81 6.15V24h-4v-7.71c0-1.84-.03-4.2-2.56-4.2-2.56 0-2.95 2-2.95 4.06V24h-4V8.5z"/>
                             </svg>
                         </a>
-                        <a href="Franklin_Fu_Resume_Oct_2026.pdf" class="icon-button" download aria-label="Resume" data-zh-aria="简历">
+                        <a href="Franklin_Fu_Resume_Dec_2026.pdf" class="icon-button" download aria-label="Resume" data-zh-aria="简历">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                                 <path d="M7 3h7l5 5v13H7z"/>
                                 <path d="M14 3v5h5M9 13h6M9 17h6"/>
@@ -106,7 +106,7 @@
                 <p>
                     <span data-zh="电气与计算机工程学士">BS in Electrical &amp; Computer Engineering</span><br/>
                     <span data-zh="华盛顿大学 · 2027年12月（预计）">University of Washington &middot; Dec 2027 (expected)</span><br/>
-                    <span class="about-note" data-zh="计算机体系结构、嵌入式系统、系统编程（C/C++）、数字电路、静力学、材料力学、运动学、概率与统计、数据驱动建模与机器学习、机器学习基础">Computer Architecture, Embedded Systems, Systems Programming (C/C++),
+                    <span class="about-note" data-zh="计算机体系结构、嵌入式系统、嵌入式系统毕业设计、系统编程（C/C++）、数字电路、静力学、材料力学、运动学、概率与统计、数据驱动建模与机器学习、机器学习基础">Computer Architecture, Embedded Systems, Embedded Systems Capstone, Systems Programming (C/C++),
                     Digital Circuits, Statics, Mechanics of Materials, Kinematics, Probability &amp; Statistics,
                     Data-Driven Modeling &amp; ML, Foundations of ML</span>
                 </p>
@@ -130,6 +130,7 @@
                         <span class="tag">FreeRTOS</span>
                         <span class="tag" data-zh="传感器集成">Sensor Integration</span>
                         <span class="tag" data-zh="电机控制">Motor Control</span>
+                        <span class="tag" data-zh="声源定位">Acoustic Localization</span>
                     </div>
                 </div>
                 <div class="skill-row">
@@ -138,7 +139,8 @@
                         <span class="tag">PyTorch</span>
                         <span class="tag">scikit-learn</span>
                         <span class="tag">OpenCV</span>
-                        <span class="tag">YOLOv8</span>
+                        <span class="tag">YOLO</span>
+                        <span class="tag" data-zh="行人重识别（OSNet）">Person Re-ID (OSNet)</span>
                         <span class="tag" data-zh="大模型评测">LLM Evaluation</span>
                     </div>
                 </div>
@@ -203,16 +205,16 @@
                         <figcaption class="poster-label" data-zh="华盛顿大学 Husky Robotics 火星车，摄于 University Rover Challenge">UW Husky Robotics rover at the University Rover Challenge</figcaption>
                     </figure>
                     <ul class="exp-bullets">
-                        <li data-zh="通过自研 HAL 移植 Bosch SensorAPI，把 BMI270 IMU 跑到 100 Hz；在查清板级硬件冲突后，把接口从 SPI 改为 I2C。">Brought up a BMI270 IMU at 100 Hz by porting Bosch's SensorAPI through a custom HAL, switching the interface from SPI to I2C after tracing a board-level hardware conflict.</li>
-                        <li data-zh="设计了双板原型（STM32G431 电调 + STM32H753 飞控），用 FDCAN 连接，作为磁场定向电机控制的基础。">Designed a dual-board prototype (STM32G431 ESC + STM32H753 flight controller) linked over FDCAN as groundwork for field-oriented motor control.</li>
-                        <li data-zh="在确认单独的 STM32 飞控无法满足团队算力需求后，正在把 PX4 集成到 Pixhawk 6X，并搭配 NVIDIA Jetson 作为伴随计算机。">Integrating PX4 on a Pixhawk 6X with an NVIDIA Jetson companion computer, after a standalone STM32 flight controller could not meet the team's computing needs.</li>
+                        <li data-zh="在确认 STM32 无法承担机载算力负载后，协助把无人机平台迁移到 Pixhawk 6X 上的 PX4，并以 Jetson Orin 作为伴随计算机。">Helped move the drone stack to PX4 on a Pixhawk 6X with a Jetson Orin companion computer, after determining that the STM32 could not handle the onboard compute load.</li>
+                        <li data-zh="通过自研 HAL 移植 Bosch SensorAPI，让 BMI270 IMU 以 100 Hz 输出校准数据；在查清板级硬件冲突后，把接口从 SPI 改为 I2C。">Brought up a BMI270 IMU streaming calibrated data at 100 Hz by porting Bosch's SensorAPI through a custom HAL, switching from SPI to I2C after tracing a board-level hardware conflict.</li>
+                        <li data-zh="在 Jetson Orin 上通过 CSI 接入 IMX219-83 双目相机；逐层排查后，把反复出现的开机探测失败定位到排线和转接头接触不良，改用 USB 全局快门双目相机解决，并写成团队调试指南。">Integrated an IMX219-83 stereo camera on the Jetson Orin over CSI, traced recurring boot-time probe failures to fragile ribbon-cable and adapter contact, resolved them by switching to a USB global-shutter stereo camera, and documented the process in a team debugging guide.</li>
                     </ul>
                     <div class="exp-tags">
                         <span class="tag">PX4 / Pixhawk</span>
                         <span class="tag">STM32</span>
                         <span class="tag">C/C++</span>
-                        <span class="tag">FDCAN</span>
-                        <span class="tag">FOC</span>
+                        <span class="tag">Jetson Orin</span>
+                        <span class="tag" data-zh="双目相机">Stereo Camera</span>
                     </div>
                     <a href="https://github.com/franklinfucab-bit/NUCLEO-H753ZI_Test_1_IMU" target="_blank" rel="noopener" class="project-link" data-zh="在 GitHub 上查看 →">View on GitHub &rarr;</a>
                 </article>
@@ -319,33 +321,71 @@
         </div>
     </section>
 
-    <!-- Independent Projects -->
+    <!-- Projects -->
     <section id="projects" class="projects reveal">
         <div class="container">
-            <h2 data-zh="独立项目">Independent Projects</h2>
+            <h2 data-zh="项目">Projects</h2>
             <div class="projects-grid">
+
+                <article class="project-card featured" id="capstone">
+                    <div class="project-header">
+                        <h3 data-zh="视觉–声学人物跟随机器人">Vision&ndash;Acoustic Person-Tracking Robot</h3>
+                        <p class="project-subtitle" data-zh="毕业设计 · Android · RP2040 · ESP32-S3">Capstone &middot; Android &middot; RP2040 &middot; ESP32-S3</p>
+                    </div>
+                    <div class="project-poster">
+                        <div class="poster-strip">
+                            <img src="capstone/robot-1.jpg" width="960" height="1280" alt="Two-wheel robot with a phone on a mast above a blue microphone-array enclosure" data-zh-alt="两轮机器人，手机架在支杆上，下方是蓝色麦克风阵列外壳" loading="lazy">
+                            <img src="capstone/robot-2.jpg" width="960" height="1280" alt="The same robot from the other side, showing the battery and drive wheel" data-zh-alt="同一台机器人的另一侧，可以看到电池和驱动轮" loading="lazy">
+                            <img src="capstone/system-diagram.jpg" width="1157" height="778" alt="System diagram: the Android phone exchanges headings and drive commands with the RP2040 over USB, and the RP2040 forwards commands over UART to the ESP32-S3, which drives two TMC2209 motor drivers" data-zh-alt="系统框图：Android 手机通过 USB 与 RP2040 交换方位和驱动指令，RP2040 经 UART 把指令转发给 ESP32-S3，由它控制两个 TMC2209 电机驱动" loading="lazy">
+                        </div>
+                        <span class="poster-label" data-zh="展示会上的机器人与三处理器架构">Showcase robot and its three-processor architecture</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li data-zh="四人团队制作的两轮机器人，跟随操作者选定的人。Android 手机在本地运行 YOLO11s-pose 和 OSNet 重识别，Raspberry Pi Pico 用六个麦克风定位声音信标，ESP32-S3 控制步进电机。人离开画面时，声音会引导机器人把镜头转回去。">A two-wheel robot, built by a team of four, that follows a person the operator selects. An Android phone runs YOLO11s-pose and OSNet re-identification on-device, a Raspberry Pi Pico locates a sound beacon with six microphones, and an ESP32-S3 drives the stepper motors. When the person leaves the frame, sound turns the camera back toward them.</li>
+                        <li data-zh="我的部分：设计了 Pico 固件所用的时延方向拟合算法。在注入一个采样点标准差时延噪声的电脑仿真测试中，3,600 个用例的误差中位数为 2.00°。">My part: designed the time-delay direction-fitting algorithm used in the Pico firmware. In a host test with injected delay noise of one sample (standard deviation), median error was 2.00&deg; across 3,600 cases.</li>
+                        <li data-zh="安全机制：处理器之间的指令带 CRC 校验，250 ms 收不到有效指令就停车；定期检查 TMC2209，驱动重置后重新配置，任一驱动不可用时两轮都停。">Fail-safe motion: CRC-checked commands, a stop after 250&nbsp;ms without a valid one, and periodic TMC2209 checks that reconfigure a driver after a reset and stop both wheels while either is unavailable.</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tech-badge">C / C++</span>
+                        <span class="tech-badge">ESP32-S3</span>
+                        <span class="tech-badge">RP2040</span>
+                        <span class="tech-badge">Android</span>
+                        <span class="tech-badge">YOLO11s-pose</span>
+                        <span class="tech-badge">OSNet</span>
+                        <span class="tech-badge" data-zh="声源定位">Acoustic Localization</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="meta-item" data-zh="2026年9月 – 2026年12月">Sept 2026 &ndash; Dec 2026</span>
+                        <span class="meta-item" data-zh="华盛顿大学 CSE/EE 475 毕业设计">UW CSE/EE 475 Capstone</span>
+                        <span class="meta-item" data-zh="与 Hongyi Mei、Bryan Zhang、Rui Kong 合作">With Hongyi Mei, Bryan Zhang, Rui Kong</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="capstone/Team7_Person_Following_Robot_Report.pdf" target="_blank" rel="noopener" class="project-link" data-zh="阅读报告 (PDF) →">Read the report (PDF) &rarr;</a>
+                        <a href="https://github.com/franklinfucab-bit/tagalong-public" target="_blank" rel="noopener" class="project-link project-link-secondary" data-zh="我的声学原型 →">My acoustic prototype &rarr;</a>
+                        <a href="https://github.com/ionlywanttodownloadthesourcesodontask/RP2040_Audio_Locator" target="_blank" rel="noopener" class="project-link project-link-secondary" data-zh="声源定位固件 →">Audio locator &rarr;</a>
+                        <a href="https://github.com/ionlywanttodownloadthesourcesodontask/Android_CV_Follow" target="_blank" rel="noopener" class="project-link project-link-secondary" data-zh="Android 应用 →">Android app &rarr;</a>
+                        <a href="https://github.com/ionlywanttodownloadthesourcesodontask/ESP32_Differential_Drive_Base" target="_blank" rel="noopener" class="project-link project-link-secondary" data-zh="驱动底盘固件 →">Drive base &rarr;</a>
+                    </div>
+                </article>
 
                 <article class="project-card">
                     <div class="project-header">
                         <h3 data-zh="自动激光打标系统">Automated Laser Marking System</h3>
-                        <p class="project-subtitle" data-zh="CV · YOLOv8 · ESP32 龙门">CV &middot; YOLOv8 &middot; ESP32 Gantry</p>
+                        <p class="project-subtitle" data-zh="ESP32 · WiFi · 步进控制">ESP32 &middot; WiFi &middot; Stepper Control</p>
                     </div>
                     <div class="project-poster">
                         <img class="poster-image" src="laser_gantry.jpg" alt="Benchtop laser-marking gantry with a laser module, stepper motors, and a breadboard of wiring" data-zh-alt="工作台上的激光打标龙门，带激光模块、步进电机和面包板接线" loading="lazy">
                         <span class="poster-label" data-zh="激光打标龙门原型">Laser-marking gantry prototype</span>
                     </div>
-                    <p class="project-description" data-zh="一套计算机视觉流程和由 ESP32 控制的激光打标龙门，用于定位 Eppendorf 管、服务医学实验室样本追踪：YOLOv8n 锚点检测和 OpenCV 单应性投影出 13×15 mm 的 96 孔网格，以克服低对比度光照失败。在重组后的 CVAT 数据集上使用 Mosaic 和 HSV 增强，改善了暗目标识别。透视校正后的坐标被转换成 G-code 和步进脉冲，经串口发给 ESP32。">
-                        A computer-vision pipeline and ESP32-controlled laser-marking gantry that localizes Eppendorf tubes for medical-lab sample tracking: YOLOv8n anchor detection and OpenCV homography project a 13&nbsp;&times;&nbsp;15&nbsp;mm 96-well grid, overcoming low-contrast lighting failures.
-                        Mosaic and HSV augmentation on restructured CVAT datasets improved dark-object recognition.
-                        Perspective-corrected coordinates become G-code and stepper pulses streamed to the ESP32 over serial.
+                    <p class="project-description" data-zh="一台自动激光打标机：手机上传并处理目标图像，再通过 WiFi 把打标数据发给 ESP32。ESP32 控制步进电机龙门并开关激光模块，用两个光学传感器作为限位开关，完成归零和行程限位。">
+                        An automated laser-marking machine: a phone uploads and processes the target image, then sends the marking data to an ESP32 over WiFi.
+                        The ESP32 drives the stepper-motor gantry and switches the laser module, using two optical sensors as limit switches for homing and travel limits.
                     </p>
                     <div class="project-tech">
-                        <span class="tech-badge">Python</span>
-                        <span class="tech-badge">YOLOv8</span>
-                        <span class="tech-badge">OpenCV</span>
                         <span class="tech-badge">ESP32</span>
-                        <span class="tech-badge">CVAT</span>
-                        <span class="tech-badge">G-code</span>
+                        <span class="tech-badge">WiFi</span>
+                        <span class="tech-badge" data-zh="步进控制">Stepper Control</span>
+                        <span class="tech-badge" data-zh="光学限位">Optical Homing</span>
                     </div>
                     <div class="project-meta">
                         <span class="meta-item" data-zh="2026年2月 – 2026年3月">Feb 2026 &ndash; Mar 2026</span>
@@ -444,9 +484,9 @@
     </section>
 
     <footer class="footer">
-        <p>&copy; <span id="footer-year">2026</span> Franklin Fu &middot; <a href="mailto:zhenyf@uw.edu">zhenyf@uw.edu</a></p>
+        <p>&copy; <span id="footer-year">2026</span> Franklin Fu &middot; <a href="mailto:franklin.fu.cab@gmail.com">franklin.fu.cab@gmail.com</a></p>
     </footer>
 
-    <script src="script.js?v=8"></script>
+    <script src="script.js?v=9"></script>
 </body>
 </html>
