@@ -59,7 +59,7 @@
                                 <path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.84v2.12h.05c.53-1.01 1.84-2.08 3.79-2.08 4.06 0 4.81 2.67 4.81 6.15V24h-4v-7.71c0-1.84-.03-4.2-2.56-4.2-2.56 0-2.95 2-2.95 4.06V24h-4V8.5z"/>
                             </svg>
                         </a>
-                        <a href="Franklin_Fu_Resume_Dec_2026.pdf" class="icon-button" download aria-label="Resume" data-zh-aria="简历">
+                        <a href="Franklin_Fu_Resume_Dec_2026.pdf" data-zh-href="Franklin_Fu_Resume_Dec_2026_ZH.pdf" class="icon-button" download aria-label="Resume" data-zh-aria="简历">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
                                 <path d="M7 3h7l5 5v13H7z"/>
                                 <path d="M14 3v5h5M9 13h6M9 17h6"/>
@@ -106,7 +106,8 @@
                 <p>
                     <span data-zh="电气与计算机工程学士">BS in Electrical &amp; Computer Engineering</span><br/>
                     <span data-zh="华盛顿大学 · 2027年12月（预计）">University of Washington &middot; Dec 2027 (expected)</span><br/>
-                    <span class="about-note" data-zh="计算机体系结构、嵌入式系统、嵌入式系统毕业设计、系统编程（C/C++）、数字电路、静力学、材料力学、运动学、概率与统计、数据驱动建模与机器学习、机器学习基础">Computer Architecture, Embedded Systems, Embedded Systems Capstone, Systems Programming (C/C++),
+                    <span data-zh="Dean's List（院长嘉许名单）：2024 秋季、2025 冬季、2026 夏季、2026 秋季">Dean's List: Autumn 2024, Winter 2025, Summer 2026, Autumn 2026</span><br/>
+                    <span class="about-note" data-zh="计算机体系结构、嵌入式系统、嵌入式系统 Capstone、系统编程（C/C++）、数字电路、静力学、材料力学、运动学、概率与统计、数据驱动建模与机器学习、机器学习基础">Computer Architecture, Embedded Systems, Embedded Systems Capstone, Systems Programming (C/C++),
                     Digital Circuits, Statics, Mechanics of Materials, Kinematics, Probability &amp; Statistics,
                     Data-Driven Modeling &amp; ML, Foundations of ML</span>
                 </p>
@@ -123,11 +124,20 @@
                     </div>
                 </div>
                 <div class="skill-row">
+                    <p class="skill-label" data-zh="体系结构与数字设计">Architecture &amp; Digital Design</p>
+                    <div class="skill-tags">
+                        <span class="tag" data-zh="流水线 CPU 设计">Pipelined CPU Design</span>
+                        <span class="tag" data-zh="缓存分析">Cache Analysis</span>
+                        <span class="tag" data-zh="RTL 仿真与验证">RTL Simulation &amp; Verification</span>
+                    </div>
+                </div>
+                <div class="skill-row">
                     <p class="skill-label" data-zh="嵌入式与机器人">Embedded &amp; Robotics</p>
                     <div class="skill-tags">
                         <span class="tag">STM32 &amp; ESP32</span>
                         <span class="tag">PX4 / Pixhawk</span>
                         <span class="tag">FreeRTOS</span>
+                        <span class="tag">SPI / I2C / UART / USB</span>
                         <span class="tag" data-zh="传感器集成">Sensor Integration</span>
                         <span class="tag" data-zh="电机控制">Motor Control</span>
                         <span class="tag" data-zh="声源定位">Acoustic Localization</span>
@@ -140,6 +150,7 @@
                         <span class="tag">scikit-learn</span>
                         <span class="tag">OpenCV</span>
                         <span class="tag">YOLO</span>
+                        <span class="tag" data-zh="神经网络（CNN、LSTM、Transformer）">Neural Networks (CNN, LSTM, Transformer)</span>
                         <span class="tag" data-zh="行人重识别（OSNet）">Person Re-ID (OSNet)</span>
                         <span class="tag" data-zh="大模型评测">LLM Evaluation</span>
                     </div>
@@ -205,9 +216,9 @@
                         <figcaption class="poster-label" data-zh="华盛顿大学 Husky Robotics 火星车，摄于 University Rover Challenge">UW Husky Robotics rover at the University Rover Challenge</figcaption>
                     </figure>
                     <ul class="exp-bullets">
-                        <li data-zh="在确认 STM32 无法承担机载算力负载后，协助把无人机平台迁移到 Pixhawk 6X 上的 PX4，并以 Jetson Orin 作为伴随计算机。">Helped move the drone stack to PX4 on a Pixhawk 6X with a Jetson Orin companion computer, after determining that the STM32 could not handle the onboard compute load.</li>
-                        <li data-zh="通过自研 HAL 移植 Bosch SensorAPI，让 BMI270 IMU 以 100 Hz 输出校准数据；在查清板级硬件冲突后，把接口从 SPI 改为 I2C。">Brought up a BMI270 IMU streaming calibrated data at 100 Hz by porting Bosch's SensorAPI through a custom HAL, switching from SPI to I2C after tracing a board-level hardware conflict.</li>
-                        <li data-zh="在 Jetson Orin 上通过 CSI 接入 IMX219-83 双目相机；逐层排查后，把反复出现的开机探测失败定位到排线和转接头接触不良，改用 USB 全局快门双目相机解决，并写成团队调试指南。">Integrated an IMX219-83 stereo camera on the Jetson Orin over CSI, traced recurring boot-time probe failures to fragile ribbon-cable and adapter contact, resolved them by switching to a USB global-shutter stereo camera, and documented the process in a team debugging guide.</li>
+                        <li data-zh="在评估确认 STM32 无法满足机载算力需求后，参与将无人机系统迁移至 Pixhawk 6X 上的 PX4，并搭配 Jetson Orin 机载计算机。">Helped move the drone stack to PX4 on a Pixhawk 6X with a Jetson Orin companion computer, after determining that the STM32 could not handle the onboard compute load.</li>
+                        <li data-zh="完成 BMI270 六轴 IMU 驱动调试，以 100 Hz 输出校准数据；通过自定义 HAL 层移植 Bosch SensorAPI，并在排查出板级硬件冲突后将通信接口由 SPI 改为 I2C。">Brought up a BMI270 6-axis IMU streaming calibrated data at 100 Hz, porting Bosch's SensorAPI through a custom HAL layer and moving from SPI to I2C after tracing a board-level hardware conflict.</li>
+                        <li data-zh="在 Jetson Orin 上通过 CSI 集成 Waveshare IMX219-83 双目相机；逐层排查相机软件栈，排除内核、驱动与设备树 overlay 问题，将反复出现的开机探测失败（I2C 错误 -121）定位到易损的排线与转接头接触不良；最终改用 ELP 1200P USB 全局快门双目相机解决问题，并编写团队调试指南。">Integrated a Waveshare IMX219-83 stereo camera on the Jetson Orin over CSI. Checked each layer of the camera stack, ruled out the kernel, driver, and device-tree overlay, and traced recurring boot-time probe failures (I2C error -121) to fragile ribbon-cable and adapter contact. Resolved it by switching to an ELP 1200P USB global-shutter stereo camera, and documented the process in a team debugging guide.</li>
                     </ul>
                     <div class="exp-tags">
                         <span class="tag">PX4 / Pixhawk</span>
@@ -329,8 +340,8 @@
 
                 <article class="project-card featured" id="capstone">
                     <div class="project-header">
-                        <h3 data-zh="视觉–声学人物跟随机器人">Vision&ndash;Acoustic Person-Tracking Robot</h3>
-                        <p class="project-subtitle" data-zh="毕业设计 · Android · RP2040 · ESP32-S3">Capstone &middot; Android &middot; RP2040 &middot; ESP32-S3</p>
+                        <h3 data-zh="视觉-声学融合人员跟踪机器人">Vision&ndash;Acoustic Person-Tracking Robot</h3>
+                        <p class="project-subtitle" data-zh="Capstone · Android · RP2040 · ESP32-S3">Capstone &middot; Android &middot; RP2040 &middot; ESP32-S3</p>
                     </div>
                     <div class="project-poster">
                         <div class="poster-strip">
@@ -355,7 +366,7 @@
                     </div>
                     <div class="project-meta">
                         <span class="meta-item" data-zh="2026年9月 – 2026年12月">Sept 2026 &ndash; Dec 2026</span>
-                        <span class="meta-item" data-zh="华盛顿大学 CSE/EE 475 毕业设计">UW CSE/EE 475 Capstone</span>
+                        <span class="meta-item" data-zh="华盛顿大学 CSE/EE 475 Capstone">UW CSE/EE 475 Capstone</span>
                         <span class="meta-item" data-zh="与 Hongyi Mei、Bryan Zhang、Rui Kong 合作">With Hongyi Mei, Bryan Zhang, Rui Kong</span>
                     </div>
                     <div class="project-links">
@@ -369,14 +380,14 @@
 
                 <article class="project-card">
                     <div class="project-header">
-                        <h3 data-zh="自动激光打标系统">Automated Laser Marking System</h3>
+                        <h3 data-zh="自动化激光标刻机">Automated Laser Marking System</h3>
                         <p class="project-subtitle" data-zh="ESP32 · WiFi · 步进控制">ESP32 &middot; WiFi &middot; Stepper Control</p>
                     </div>
                     <div class="project-poster">
-                        <img class="poster-image" src="laser_gantry.jpg" alt="Benchtop laser-marking gantry with a laser module, stepper motors, and a breadboard of wiring" data-zh-alt="工作台上的激光打标龙门，带激光模块、步进电机和面包板接线" loading="lazy">
-                        <span class="poster-label" data-zh="激光打标龙门原型">Laser-marking gantry prototype</span>
+                        <img class="poster-image" src="laser_gantry.jpg" alt="Benchtop laser-marking gantry with a laser module, stepper motors, and a breadboard of wiring" data-zh-alt="工作台上的激光标刻龙门，带激光模块、步进电机和面包板接线" loading="lazy">
+                        <span class="poster-label" data-zh="激光标刻龙门原型">Laser-marking gantry prototype</span>
                     </div>
-                    <p class="project-description" data-zh="一台自动激光打标机：手机上传并处理目标图像，再通过 WiFi 把打标数据发给 ESP32。ESP32 控制步进电机龙门并开关激光模块，用两个光学传感器作为限位开关，完成归零和行程限位。">
+                    <p class="project-description" data-zh="一台自动化激光标刻机：手机上传并处理目标图像，再通过 WiFi 把标刻数据发给 ESP32。ESP32 控制步进电机龙门并开关激光模块，用两个光学传感器作为限位开关，完成归零和行程限位。">
                         An automated laser-marking machine: a phone uploads and processes the target image, then sends the marking data to an ESP32 over WiFi.
                         The ESP32 drives the stepper-motor gantry and switches the laser module, using two optical sensors as limit switches for homing and travel limits.
                     </p>
@@ -395,7 +406,7 @@
 
                 <article class="project-card">
                     <div class="project-header">
-                        <h3 data-zh="BinSense — 非接触式智能垃圾桶">BinSense &mdash; Touchless Smart Waste Bin</h3>
+                        <h3 data-zh="BinSense — 非接触式感应垃圾桶">BinSense &mdash; Touchless Sensing Waste Bin</h3>
                         <p class="project-subtitle">ESP32-S3 &middot; FreeRTOS &middot; C++</p>
                     </div>
                     <p class="project-description" data-zh-html="作为双核 FreeRTOS 应用制作的非接触式垃圾桶，协调四个传感器：人体红外检测到手时打开步进电机驱动的盖子，超声波检测填充量，光敏电阻检测盖子状态，温湿度监测提示变质，状态显示在 1602 LCD 上。并发的超声波 &lt;code&gt;pulseIn()&lt;/code&gt; 测量破坏了 DHT11 的 bit-bang 时序，用中断锁定修复。加入了自校准，并用光敏电阻反馈做闭环动作确认，文档用 Doxygen 编写。">
@@ -411,7 +422,7 @@
                         <span class="tech-badge" data-zh="传感器融合">Sensor Fusion</span>
                     </div>
                     <div class="project-meta">
-                        <span class="meta-item">2026</span>
+                        <span class="meta-item" data-zh="2026年8月">Aug 2026</span>
                         <span class="meta-item" data-zh="独立项目">Independent Project</span>
                     </div>
                     <div class="project-links">
@@ -442,7 +453,7 @@
                         <span class="tech-badge" data-zh="缓存分析">Cache Analysis</span>
                     </div>
                     <div class="project-meta">
-                        <span class="meta-item">2026</span>
+                        <span class="meta-item" data-zh="2026年9月">Sept 2026</span>
                         <span class="meta-item" data-zh="课程项目">Course Project</span>
                     </div>
                     <a href="https://github.com/franklinfucab-bit/5-Stage-Pipelined-LEGv8-Processor-UW-EE-469-" target="_blank" rel="noopener" class="project-link" data-zh="在 GitHub 上查看 →">View on GitHub &rarr;</a>
@@ -486,6 +497,6 @@
         <p>&copy; <span id="footer-year">2026</span> Franklin Fu &middot; <a href="mailto:franklin.fu.cab@gmail.com">franklin.fu.cab@gmail.com</a></p>
     </footer>
 
-    <script src="script.js?v=9"></script>
+    <script src="script.js?v=10"></script>
 </body>
 </html>

@@ -64,6 +64,11 @@
             }
         });
 
+        document.querySelectorAll('[data-zh-href]').forEach((el) => {
+            if (!el.dataset.enHref) el.dataset.enHref = el.getAttribute('href');
+            el.setAttribute('href', zh ? el.dataset.zhHref : el.dataset.enHref);
+        });
+
         const meta = document.querySelector('meta[name="description"]');
         if (meta) meta.setAttribute('content', pageCopy[currentLang].description);
         document.title = pageCopy[currentLang].title;

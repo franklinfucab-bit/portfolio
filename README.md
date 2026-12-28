@@ -18,7 +18,8 @@ portfolio/
 ├── index.html                             # All page content
 ├── styles.css                             # All styling (mobile-first, with reveal animations)
 ├── script.js                              # Smooth-scroll, active-nav highlight, scroll reveal
-├── Franklin_Fu_Resume_Dec_2026.pdf        # Downloadable resume (hero CTA)
+├── Franklin_Fu_Resume_Dec_2026.pdf        # Resume download on the English page
+├── Franklin_Fu_Resume_Dec_2026_ZH.pdf     # Resume download on the Chinese page
 ├── HapNav_Poster.jpg                      # Poster on featured HaptiNav project (504 KB)
 ├── nailsense_demo.jpg                     # Poster on featured NailSense project
 ├── husky_rover.jpg                        # Photo on Husky Robotics drone firmware card (154 KB)
