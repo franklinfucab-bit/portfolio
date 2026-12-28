@@ -884,6 +884,19 @@ html[lang="zh-Hans"] .nav-link {
     display: block;
 }
 
+/* A 3:4 photo beside a landscape diagram, both at the same height */
+.poster-strip {
+    display: grid;
+    grid-template-columns: 0.75fr 1.487fr;
+    gap: 1px;
+}
+
+.poster-strip img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 .poster-label {
     display: block;
     text-align: left;
@@ -1402,6 +1415,7 @@ body.no-scroll { overflow: hidden; }
 
     .projects-grid { grid-template-columns: 1fr; }
     .project-card.featured { grid-column: 1; }
+    .poster-strip { grid-template-columns: 1fr; }
 
     .skill-row {
         grid-template-columns: 1fr;

@@ -7,7 +7,7 @@ A clean, responsive personal portfolio site for Franklin Fu (UW ECE, Dec 2027 ex
 - **Home** — name, title, tagline, status / focus / base, climbing photo, and compact contact buttons (email, GitHub, LinkedIn, resume)
 - **About** — short bio, education, and skills as compact tag rows
 - **Experience** — one entry per role, with its project image, link, and tags folded in. UW Solar and Dilipow sit in a short Other Experience block. The FTC gallery shows two photos until "Show more"
-- **Independent Projects** — laser marking, BinSense, and the 5-stage LEGv8 processor
+- **Projects** — the person-tracking robot capstone (featured), laser marking, BinSense, and the 5-stage LEGv8 processor
 - **Publications** — two compact citations, each linking to its experience entry
 - **Footer** — copyright and email
 
@@ -18,12 +18,13 @@ portfolio/
 ├── index.html                             # All page content
 ├── styles.css                             # All styling (mobile-first, with reveal animations)
 ├── script.js                              # Smooth-scroll, active-nav highlight, scroll reveal
-├── Franklin_Fu_Resume_Oct_2026.pdf        # Downloadable resume (hero CTA)
+├── Franklin_Fu_Resume_Dec_2026.pdf        # Downloadable resume (hero CTA)
 ├── HapNav_Poster.jpg                      # Poster on featured HaptiNav project (504 KB)
 ├── nailsense_demo.jpg                     # Poster on featured NailSense project
 ├── husky_rover.jpg                        # Photo on Husky Robotics drone firmware card (154 KB)
 ├── ep_tube_marker.jpg                     # Photo on automated laser marking card (204 KB)
 ├── legv8_datapath.jpg                     # Datapath diagram on 5-stage LEGv8 project card
+├── capstone/                              # Capstone robot photo, system diagram, and final report PDF
 ├── hero/                                  # Hero portrait slideshow images (3 photos, 4:5 cropped)
 │   ├── photo-1.jpg                        # Lab work (primary)
 │   ├── photo-2.jpg                        # Bouldering on top of a boulder
@@ -167,6 +168,7 @@ Connect the repo. Build command: *(none)*. Publish directory: `.`.
 
 | Project | Repo |
 | --- | --- |
+| Person-tracking robot (capstone) | [Android app](https://github.com/ionlywanttodownloadthesourcesodontask/Android_CV_Follow), [drive base](https://github.com/ionlywanttodownloadthesourcesodontask/ESP32_Differential_Drive_Base), [audio locator](https://github.com/ionlywanttodownloadthesourcesodontask/RP2040_Audio_Locator), [acoustic prototype](https://github.com/franklinfucab-bit/tagalong-public) |
 | HaptiNav | <https://github.com/Xheawn/haptic-nav-system> |
 | NailSense | *(internal / Ubicomp Lab)* |
 | 5-Stage Pipelined LEGv8 Processor | <https://github.com/franklinfucab-bit/5-Stage-Pipelined-LEGv8-Processor-UW-EE-469-> |
